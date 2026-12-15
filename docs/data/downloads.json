@@ -2,7 +2,7 @@
   "meta": {
     "version": 2,
     "createdAt": "2026-04-14T21:50:32.448Z",
-    "updatedAt": "2026-12-14T19:22:00.692Z",
+    "updatedAt": "2026-12-15T15:26:24.120Z",
     "repo": "BitBoxSwiss/bitbox-wallet-app"
   },
   "syncRuns": [
@@ -10043,6 +10043,13 @@
       "repo": "BitBoxSwiss/bitbox-wallet-app",
       "fetchedReleaseCount": 97,
       "storedAssetSnapshotCount": 453
+    },
+    {
+      "id": "d8b11095-b2b8-4c07-bc1b-eb3553e8e3a1",
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "repo": "BitBoxSwiss/bitbox-wallet-app",
+      "fetchedReleaseCount": 97,
+      "storedAssetSnapshotCount": 453
     }
   ],
   "snapshotFiles": [
@@ -10089,7 +10096,7 @@
     {
       "month": "2026-12",
       "file": "snapshots/2026-12.json",
-      "snapshotCount": 11181
+      "snapshotCount": 11634
     }
   ]
 }

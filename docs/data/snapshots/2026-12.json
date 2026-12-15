@@ -111810,6 +111810,4536 @@
       "platform": "linux",
       "distribution": "deb",
       "downloadCount": 94
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.2",
+      "releaseName": "v4.53.2",
+      "releasePublishedAt": "2026-12-14T11:50:56Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.2",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 12
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.2",
+      "releaseName": "v4.53.2",
+      "releasePublishedAt": "2026-12-14T11:50:56Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.2",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 379
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.2",
+      "releaseName": "v4.53.2",
+      "releasePublishedAt": "2026-12-14T11:50:56Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.2",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 743
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.2",
+      "releaseName": "v4.53.2",
+      "releasePublishedAt": "2026-12-14T11:50:56Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.2",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 347
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.2",
+      "releaseName": "v4.53.2",
+      "releasePublishedAt": "2026-12-14T11:50:56Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.2",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 51
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.2",
+      "releaseName": "v4.53.2",
+      "releasePublishedAt": "2026-12-14T11:50:56Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.2",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 60
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.1",
+      "releaseName": "v4.53.1",
+      "releasePublishedAt": "2026-11-24T11:04:33Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 9628
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.0",
+      "releaseName": "v4.53.0",
+      "releasePublishedAt": "2026-11-19T10:34:48Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 260
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.0",
+      "releaseName": "v4.53.0",
+      "releasePublishedAt": "2026-11-19T10:34:48Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 1695
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.0",
+      "releaseName": "v4.53.0",
+      "releasePublishedAt": "2026-11-19T10:34:48Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.0",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 10870
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.0",
+      "releaseName": "v4.53.0",
+      "releasePublishedAt": "2026-11-19T10:34:48Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 4702
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.0",
+      "releaseName": "v4.53.0",
+      "releasePublishedAt": "2026-11-19T10:34:48Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 876
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.53.0",
+      "releaseName": "v4.53.0",
+      "releasePublishedAt": "2026-11-19T10:34:48Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.53.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1972
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.52.0",
+      "releaseName": "v4.52.0",
+      "releasePublishedAt": "2026-09-15T09:56:15Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.52.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 471
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.52.0",
+      "releaseName": "v4.52.0",
+      "releasePublishedAt": "2026-09-15T09:56:15Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.52.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 1509
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.52.0",
+      "releaseName": "v4.52.0",
+      "releasePublishedAt": "2026-09-15T09:56:15Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.52.0",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 23281
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.52.0",
+      "releaseName": "v4.52.0",
+      "releasePublishedAt": "2026-09-15T09:56:15Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.52.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 18870
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.52.0",
+      "releaseName": "v4.52.0",
+      "releasePublishedAt": "2026-09-15T09:56:15Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.52.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 1324
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.52.0",
+      "releaseName": "v4.52.0",
+      "releasePublishedAt": "2026-09-15T09:56:15Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.52.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 3142
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.4",
+      "releaseName": "v4.51.4",
+      "releasePublishedAt": "2026-08-07T01:19:18Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.4",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 333
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.4",
+      "releaseName": "v4.51.4",
+      "releasePublishedAt": "2026-08-07T01:19:18Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.4",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 1200
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.4",
+      "releaseName": "v4.51.4",
+      "releasePublishedAt": "2026-08-07T01:19:18Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.4",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 18121
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.4",
+      "releaseName": "v4.51.4",
+      "releasePublishedAt": "2026-08-07T01:19:18Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.4",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 20467
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.4",
+      "releaseName": "v4.51.4",
+      "releasePublishedAt": "2026-08-07T01:19:18Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.4",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 1129
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.4",
+      "releaseName": "v4.51.4",
+      "releasePublishedAt": "2026-08-07T01:19:18Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.4",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 2647
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.3",
+      "releaseName": "v4.51.3",
+      "releasePublishedAt": "2026-07-09T20:44:07Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.3",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 251
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.3",
+      "releaseName": "v4.51.3",
+      "releasePublishedAt": "2026-07-09T20:44:07Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.3",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 1482
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.3",
+      "releaseName": "v4.51.3",
+      "releasePublishedAt": "2026-07-09T20:44:07Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.3",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 16173
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.3",
+      "releaseName": "v4.51.3",
+      "releasePublishedAt": "2026-07-09T20:44:07Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.3",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 15559
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.3",
+      "releaseName": "v4.51.3",
+      "releasePublishedAt": "2026-07-09T20:44:07Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.3",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 952
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.3",
+      "releaseName": "v4.51.3",
+      "releasePublishedAt": "2026-07-09T20:44:07Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.3",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1861
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.2",
+      "releaseName": "v4.51.2",
+      "releasePublishedAt": "2026-07-03T07:03:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.2",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 39
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.2",
+      "releaseName": "v4.51.2",
+      "releasePublishedAt": "2026-07-03T07:03:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.2",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 453
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.2",
+      "releaseName": "v4.51.2",
+      "releasePublishedAt": "2026-07-03T07:03:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.2",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 1547
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.2",
+      "releaseName": "v4.51.2",
+      "releasePublishedAt": "2026-07-03T07:03:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.2",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 1974
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.2",
+      "releaseName": "v4.51.2",
+      "releasePublishedAt": "2026-07-03T07:03:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.2",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 123
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.2",
+      "releaseName": "v4.51.2",
+      "releasePublishedAt": "2026-07-03T07:03:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.2",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 279
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.0",
+      "releaseName": "v4.51.0",
+      "releasePublishedAt": "2026-05-12T09:06:17Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 289
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.0",
+      "releaseName": "v4.51.0",
+      "releasePublishedAt": "2026-05-12T09:06:17Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 2506
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.0",
+      "releaseName": "v4.51.0",
+      "releasePublishedAt": "2026-05-12T09:06:17Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.0",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 18698
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.0",
+      "releaseName": "v4.51.0",
+      "releasePublishedAt": "2026-05-12T09:06:17Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 13178
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.0",
+      "releaseName": "v4.51.0",
+      "releasePublishedAt": "2026-05-12T09:06:17Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 1013
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.51.0",
+      "releaseName": "v4.51.0",
+      "releasePublishedAt": "2026-05-12T09:06:17Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.51.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1716
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.1",
+      "releaseName": "v4.50.1",
+      "releasePublishedAt": "2026-01-27T16:12:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 507
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.1",
+      "releaseName": "v4.50.1",
+      "releasePublishedAt": "2026-01-27T16:12:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 1525
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.1",
+      "releaseName": "v4.50.1",
+      "releasePublishedAt": "2026-01-27T16:12:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.1",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 24190
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.1",
+      "releaseName": "v4.50.1",
+      "releasePublishedAt": "2026-01-27T16:12:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 20921
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.1",
+      "releaseName": "v4.50.1",
+      "releasePublishedAt": "2026-01-27T16:12:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 1765
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.1",
+      "releaseName": "v4.50.1",
+      "releasePublishedAt": "2026-01-27T16:12:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 2802
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.0",
+      "releaseName": "v4.50.0",
+      "releasePublishedAt": "2026-01-21T14:43:19Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 40
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.0",
+      "releaseName": "v4.50.0",
+      "releasePublishedAt": "2026-01-21T14:43:19Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 246
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.0",
+      "releaseName": "v4.50.0",
+      "releasePublishedAt": "2026-01-21T14:43:19Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.0",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 1055
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.0",
+      "releaseName": "v4.50.0",
+      "releasePublishedAt": "2026-01-21T14:43:19Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 1810
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.0",
+      "releaseName": "v4.50.0",
+      "releasePublishedAt": "2026-01-21T14:43:19Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 108
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.50.0",
+      "releaseName": "v4.50.0",
+      "releasePublishedAt": "2026-01-21T14:43:19Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.50.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 215
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.49.0",
+      "releaseName": "v4.49.0",
+      "releasePublishedAt": "2025-11-04T13:29:45Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.49.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 447
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.49.0",
+      "releaseName": "v4.49.0",
+      "releasePublishedAt": "2025-11-04T13:29:45Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.49.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 1189
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.49.0",
+      "releaseName": "v4.49.0",
+      "releasePublishedAt": "2025-11-04T13:29:45Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.49.0",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 13827
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.49.0",
+      "releaseName": "v4.49.0",
+      "releasePublishedAt": "2025-11-04T13:29:45Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.49.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 24328
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.49.0",
+      "releaseName": "v4.49.0",
+      "releasePublishedAt": "2025-11-04T13:29:45Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.49.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 1545
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.49.0",
+      "releaseName": "v4.49.0",
+      "releasePublishedAt": "2025-11-04T13:29:45Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.49.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 3109
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.8",
+      "releaseName": "v4.48.8",
+      "releasePublishedAt": "2025-10-14T17:07:11Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.8",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 4758
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.6",
+      "releaseName": "v4.48.6",
+      "releasePublishedAt": "2025-09-30T14:19:16Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.6",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 818
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.5",
+      "releaseName": "v4.48.5",
+      "releasePublishedAt": "2025-09-30T07:57:37Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.5",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 227
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.5",
+      "releaseName": "v4.48.5",
+      "releasePublishedAt": "2025-09-30T07:57:37Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.5",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 88
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.5",
+      "releaseName": "v4.48.5",
+      "releasePublishedAt": "2025-09-30T07:57:37Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.5",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 2914
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.5",
+      "releaseName": "v4.48.5",
+      "releasePublishedAt": "2025-09-30T07:57:37Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.5",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 13281
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.5",
+      "releaseName": "v4.48.5",
+      "releasePublishedAt": "2025-09-30T07:57:37Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.5",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 809
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.5",
+      "releaseName": "v4.48.5",
+      "releasePublishedAt": "2025-09-30T07:57:37Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.5",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1595
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.4",
+      "releaseName": "v4.48.4",
+      "releasePublishedAt": "2025-08-19T09:34:05Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.4",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 6656
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.3",
+      "releaseName": "v4.48.3",
+      "releasePublishedAt": "2025-08-11T11:58:37Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.3",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 957
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.1",
+      "releaseName": "v4.48.1",
+      "releasePublishedAt": "2025-07-25T09:35:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 338
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.1",
+      "releaseName": "v4.48.1",
+      "releasePublishedAt": "2025-07-25T09:35:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 995
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.1",
+      "releaseName": "v4.48.1",
+      "releasePublishedAt": "2025-07-25T09:35:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.1",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 6383
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.1",
+      "releaseName": "v4.48.1",
+      "releasePublishedAt": "2025-07-25T09:35:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 22686
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.1",
+      "releaseName": "v4.48.1",
+      "releasePublishedAt": "2025-07-25T09:35:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 379
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.48.1",
+      "releaseName": "v4.48.1",
+      "releasePublishedAt": "2025-07-25T09:35:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.48.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 2543
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.3",
+      "releaseName": "v4.47.3",
+      "releasePublishedAt": "2025-05-26T08:58:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.3",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 215
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.3",
+      "releaseName": "v4.47.3",
+      "releasePublishedAt": "2025-05-26T08:58:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.3",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 755
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.3",
+      "releaseName": "v4.47.3",
+      "releasePublishedAt": "2025-05-26T08:58:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.3",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 7689
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.3",
+      "releaseName": "v4.47.3",
+      "releasePublishedAt": "2025-05-26T08:58:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.3",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 14611
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.3",
+      "releaseName": "v4.47.3",
+      "releasePublishedAt": "2025-05-26T08:58:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.3",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 901
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.3",
+      "releaseName": "v4.47.3",
+      "releasePublishedAt": "2025-05-26T08:58:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.3",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1566
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.2",
+      "releaseName": "v4.47.2",
+      "releasePublishedAt": "2025-03-18T09:53:03Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.2",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 250
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.2",
+      "releaseName": "v4.47.2",
+      "releasePublishedAt": "2025-03-18T09:53:03Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.2",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 1294
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.2",
+      "releaseName": "v4.47.2",
+      "releasePublishedAt": "2025-03-18T09:53:03Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.2",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 2222
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.1",
+      "releaseName": "v4.47.1",
+      "releasePublishedAt": "2025-03-12T10:36:28Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 141
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.1",
+      "releaseName": "v4.47.1",
+      "releasePublishedAt": "2025-03-12T10:36:28Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 242
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.1",
+      "releaseName": "v4.47.1",
+      "releasePublishedAt": "2025-03-12T10:36:28Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 703
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.0",
+      "releaseName": "v4.47.0",
+      "releasePublishedAt": "2025-03-09T20:28:00Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 40
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.0",
+      "releaseName": "v4.47.0",
+      "releasePublishedAt": "2025-03-09T20:28:00Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 1248
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.0",
+      "releaseName": "v4.47.0",
+      "releasePublishedAt": "2025-03-09T20:28:00Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.0",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 14311
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.0",
+      "releaseName": "v4.47.0",
+      "releasePublishedAt": "2025-03-09T20:28:00Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 25241
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.0",
+      "releaseName": "v4.47.0",
+      "releasePublishedAt": "2025-03-09T20:28:00Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 137
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.47.0",
+      "releaseName": "v4.47.0",
+      "releasePublishedAt": "2025-03-09T20:28:00Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.47.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 227
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.3",
+      "releaseName": "v4.46.3",
+      "releasePublishedAt": "2024-11-26T13:28:27Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.3",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 512
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.3",
+      "releaseName": "v4.46.3",
+      "releasePublishedAt": "2024-11-26T13:28:27Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.3",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 1307
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.3",
+      "releaseName": "v4.46.3",
+      "releasePublishedAt": "2024-11-26T13:28:27Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.3",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 3774
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.2",
+      "releaseName": "v4.46.2",
+      "releasePublishedAt": "2024-11-22T14:23:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.2",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 45
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.2",
+      "releaseName": "v4.46.2",
+      "releasePublishedAt": "2024-11-22T14:23:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.2",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 123
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.2",
+      "releaseName": "v4.46.2",
+      "releasePublishedAt": "2024-11-22T14:23:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.2",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 380
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.1",
+      "releaseName": "v4.46.1",
+      "releasePublishedAt": "2024-11-21T12:04:24Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 1486
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.0",
+      "releaseName": "v4.46.0",
+      "releasePublishedAt": "2024-11-18T15:54:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 65
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.0",
+      "releaseName": "v4.46.0",
+      "releasePublishedAt": "2024-11-18T15:54:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 137
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.0",
+      "releaseName": "v4.46.0",
+      "releasePublishedAt": "2024-11-18T15:54:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.0",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 21804
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.0",
+      "releaseName": "v4.46.0",
+      "releasePublishedAt": "2024-11-18T15:54:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 40494
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.0",
+      "releaseName": "v4.46.0",
+      "releasePublishedAt": "2024-11-18T15:54:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 149
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.46.0",
+      "releaseName": "v4.46.0",
+      "releasePublishedAt": "2024-11-18T15:54:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.46.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 385
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.45.0",
+      "releaseName": "v4.45.0",
+      "releasePublishedAt": "2024-10-10T05:06:55Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.45.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 182
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.45.0",
+      "releaseName": "v4.45.0",
+      "releasePublishedAt": "2024-10-10T05:06:55Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.45.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 307
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.45.0",
+      "releaseName": "v4.45.0",
+      "releasePublishedAt": "2024-10-10T05:06:55Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.45.0",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 9077
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.45.0",
+      "releaseName": "v4.45.0",
+      "releasePublishedAt": "2024-10-10T05:06:55Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.45.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 17219
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.45.0",
+      "releaseName": "v4.45.0",
+      "releasePublishedAt": "2024-10-10T05:06:55Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.45.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 592
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.45.0",
+      "releaseName": "v4.45.0",
+      "releasePublishedAt": "2024-10-10T05:06:55Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.45.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1611
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.44.1",
+      "releaseName": "v4.44.1",
+      "releasePublishedAt": "2024-10-02T08:27:55Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.44.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 133
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.44.1",
+      "releaseName": "v4.44.1",
+      "releasePublishedAt": "2024-10-02T08:27:55Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.44.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 259
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.44.1",
+      "releaseName": "v4.44.1",
+      "releasePublishedAt": "2024-10-02T08:27:55Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.44.1",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 5117
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.44.1",
+      "releaseName": "v4.44.1",
+      "releasePublishedAt": "2024-10-02T08:27:55Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.44.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 314
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.44.1",
+      "releaseName": "v4.44.1",
+      "releasePublishedAt": "2024-10-02T08:27:55Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.44.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1108
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.43.0",
+      "releaseName": "v4.43.0",
+      "releasePublishedAt": "2024-07-09T11:09:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.43.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 278
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.43.0",
+      "releaseName": "v4.43.0",
+      "releasePublishedAt": "2024-07-09T11:09:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.43.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 425
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.43.0",
+      "releaseName": "v4.43.0",
+      "releasePublishedAt": "2024-07-09T11:09:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.43.0",
+      "platform": "macos",
+      "distribution": "dmg",
+      "downloadCount": 12101
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.43.0",
+      "releaseName": "v4.43.0",
+      "releasePublishedAt": "2024-07-09T11:09:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.43.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 22750
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.43.0",
+      "releaseName": "v4.43.0",
+      "releasePublishedAt": "2024-07-09T11:09:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.43.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 838
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.43.0",
+      "releaseName": "v4.43.0",
+      "releasePublishedAt": "2024-07-09T11:09:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.43.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 2515
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.1",
+      "releaseName": "v4.42.1",
+      "releasePublishedAt": "2024-06-17T12:36:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 68
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.1",
+      "releaseName": "v4.42.1",
+      "releasePublishedAt": "2024-06-17T12:36:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 128
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.1",
+      "releaseName": "v4.42.1",
+      "releasePublishedAt": "2024-06-17T12:36:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 2009
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.1",
+      "releaseName": "v4.42.1",
+      "releasePublishedAt": "2024-06-17T12:36:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 5646
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.1",
+      "releaseName": "v4.42.1",
+      "releasePublishedAt": "2024-06-17T12:36:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 221
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.1",
+      "releaseName": "v4.42.1",
+      "releasePublishedAt": "2024-06-17T12:36:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 518
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.0",
+      "releaseName": "v4.42.0",
+      "releasePublishedAt": "2024-04-22T10:28:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 228
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.0",
+      "releaseName": "v4.42.0",
+      "releasePublishedAt": "2024-04-22T10:28:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 425
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.0",
+      "releaseName": "v4.42.0",
+      "releasePublishedAt": "2024-04-22T10:28:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 9430
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.0",
+      "releaseName": "v4.42.0",
+      "releasePublishedAt": "2024-04-22T10:28:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 19086
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.0",
+      "releaseName": "v4.42.0",
+      "releasePublishedAt": "2024-04-22T10:28:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 764
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.42.0",
+      "releaseName": "v4.42.0",
+      "releasePublishedAt": "2024-04-22T10:28:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.42.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1878
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.41.0",
+      "releaseName": "v4.41.0",
+      "releasePublishedAt": "2024-02-08T11:45:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.41.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 343
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.41.0",
+      "releaseName": "v4.41.0",
+      "releasePublishedAt": "2024-02-08T11:45:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.41.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 302
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.41.0",
+      "releaseName": "v4.41.0",
+      "releasePublishedAt": "2024-02-08T11:45:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.41.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 14483
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.41.0",
+      "releaseName": "v4.41.0",
+      "releasePublishedAt": "2024-02-08T11:45:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.41.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 26525
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.41.0",
+      "releaseName": "v4.41.0",
+      "releasePublishedAt": "2024-02-08T11:45:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.41.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 777
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.41.0",
+      "releaseName": "v4.41.0",
+      "releasePublishedAt": "2024-02-08T11:45:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.41.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 2687
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.40.0",
+      "releaseName": "v4.40.0",
+      "releasePublishedAt": "2023-12-18T16:08:24Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.40.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 233
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.40.0",
+      "releaseName": "v4.40.0",
+      "releasePublishedAt": "2023-12-18T16:08:24Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.40.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 309
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.40.0",
+      "releaseName": "v4.40.0",
+      "releasePublishedAt": "2023-12-18T16:08:24Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.40.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 9860
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.40.0",
+      "releaseName": "v4.40.0",
+      "releasePublishedAt": "2023-12-18T16:08:24Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.40.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 17902
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.40.0",
+      "releaseName": "v4.40.0",
+      "releasePublishedAt": "2023-12-18T16:08:24Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.40.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 545
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.40.0",
+      "releaseName": "v4.40.0",
+      "releasePublishedAt": "2023-12-18T16:08:24Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.40.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1878
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.39.0",
+      "releaseName": "v4.39.0",
+      "releasePublishedAt": "2023-08-23T11:26:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.39.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 353
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.39.0",
+      "releaseName": "v4.39.0",
+      "releasePublishedAt": "2023-08-23T11:26:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.39.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 325
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.39.0",
+      "releaseName": "v4.39.0",
+      "releasePublishedAt": "2023-08-23T11:26:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.39.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 13306
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.39.0",
+      "releaseName": "v4.39.0",
+      "releasePublishedAt": "2023-08-23T11:26:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.39.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 26121
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.39.0",
+      "releaseName": "v4.39.0",
+      "releasePublishedAt": "2023-08-23T11:26:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.39.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 896
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.39.0",
+      "releaseName": "v4.39.0",
+      "releasePublishedAt": "2023-08-23T11:26:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.39.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 2760
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.38.0",
+      "releaseName": "v4.38.0",
+      "releasePublishedAt": "2023-06-29T10:51:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.38.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 279
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.38.0",
+      "releaseName": "v4.38.0",
+      "releasePublishedAt": "2023-06-29T10:51:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.38.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 168
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.38.0",
+      "releaseName": "v4.38.0",
+      "releasePublishedAt": "2023-06-29T10:51:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.38.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 6559
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.38.0",
+      "releaseName": "v4.38.0",
+      "releasePublishedAt": "2023-06-29T10:51:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.38.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 14490
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.38.0",
+      "releaseName": "v4.38.0",
+      "releasePublishedAt": "2023-06-29T10:51:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.38.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 404
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.38.0",
+      "releaseName": "v4.38.0",
+      "releasePublishedAt": "2023-06-29T10:51:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.38.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1596
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.1",
+      "releaseName": "v4.37.1",
+      "releasePublishedAt": "2023-06-19T04:56:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 54
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.1",
+      "releaseName": "v4.37.1",
+      "releasePublishedAt": "2023-06-19T04:56:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 85
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.1",
+      "releaseName": "v4.37.1",
+      "releasePublishedAt": "2023-06-19T04:56:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 923
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.1",
+      "releaseName": "v4.37.1",
+      "releasePublishedAt": "2023-06-19T04:56:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 1765
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.1",
+      "releaseName": "v4.37.1",
+      "releasePublishedAt": "2023-06-19T04:56:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 79
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.1",
+      "releaseName": "v4.37.1",
+      "releasePublishedAt": "2023-06-19T04:56:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 226
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.0",
+      "releaseName": "v4.37.0",
+      "releasePublishedAt": "2023-04-13T00:25:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 243
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.0",
+      "releaseName": "v4.37.0",
+      "releasePublishedAt": "2023-04-13T00:25:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 168
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.0",
+      "releaseName": "v4.37.0",
+      "releasePublishedAt": "2023-04-13T00:25:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 6912
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.0",
+      "releaseName": "v4.37.0",
+      "releasePublishedAt": "2023-04-13T00:25:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 12750
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.0",
+      "releaseName": "v4.37.0",
+      "releasePublishedAt": "2023-04-13T00:25:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 476
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.37.0",
+      "releaseName": "v4.37.0",
+      "releasePublishedAt": "2023-04-13T00:25:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.37.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1430
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.36.1",
+      "releaseName": "v4.36.1",
+      "releasePublishedAt": "2023-03-17T08:34:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.36.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 5704
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.36.0",
+      "releaseName": "v4.36.0",
+      "releasePublishedAt": "2023-03-08T10:53:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.36.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 187
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.36.0",
+      "releaseName": "v4.36.0",
+      "releasePublishedAt": "2023-03-08T10:53:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.36.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 120
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.36.0",
+      "releaseName": "v4.36.0",
+      "releasePublishedAt": "2023-03-08T10:53:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.36.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 5361
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.36.0",
+      "releaseName": "v4.36.0",
+      "releasePublishedAt": "2023-03-08T10:53:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.36.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 9220
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.36.0",
+      "releaseName": "v4.36.0",
+      "releasePublishedAt": "2023-03-08T10:53:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.36.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 317
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.36.0",
+      "releaseName": "v4.36.0",
+      "releasePublishedAt": "2023-03-08T10:53:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.36.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1081
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.1",
+      "releaseName": "v4.35.1",
+      "releasePublishedAt": "2022-12-06T09:21:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 197
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.1",
+      "releaseName": "v4.35.1",
+      "releasePublishedAt": "2022-12-06T09:21:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 149
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.1",
+      "releaseName": "v4.35.1",
+      "releasePublishedAt": "2022-12-06T09:21:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 7071
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.1",
+      "releaseName": "v4.35.1",
+      "releasePublishedAt": "2022-12-06T09:21:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 15125
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.1",
+      "releaseName": "v4.35.1",
+      "releasePublishedAt": "2022-12-06T09:21:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 438
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.1",
+      "releaseName": "v4.35.1",
+      "releasePublishedAt": "2022-12-06T09:21:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1539
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.0",
+      "releaseName": "v4.35.0",
+      "releasePublishedAt": "2022-11-17T10:41:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 170
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.0",
+      "releaseName": "v4.35.0",
+      "releasePublishedAt": "2022-11-17T10:41:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 70
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.0",
+      "releaseName": "v4.35.0",
+      "releasePublishedAt": "2022-11-17T10:41:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 3368
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.0",
+      "releaseName": "v4.35.0",
+      "releasePublishedAt": "2022-11-17T10:41:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 8949
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.0",
+      "releaseName": "v4.35.0",
+      "releasePublishedAt": "2022-11-17T10:41:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 265
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.35.0",
+      "releaseName": "v4.35.0",
+      "releasePublishedAt": "2022-11-17T10:41:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.35.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 647
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.34.0",
+      "releaseName": "v4.34.0",
+      "releasePublishedAt": "2022-06-20T15:49:33Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.34.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 274
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.34.0",
+      "releaseName": "v4.34.0",
+      "releasePublishedAt": "2022-06-20T15:49:33Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.34.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 157
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.34.0",
+      "releaseName": "v4.34.0",
+      "releasePublishedAt": "2022-06-20T15:49:33Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.34.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 9457
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.34.0",
+      "releaseName": "v4.34.0",
+      "releasePublishedAt": "2022-06-20T15:49:33Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.34.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 21760
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.34.0",
+      "releaseName": "v4.34.0",
+      "releasePublishedAt": "2022-06-20T15:49:33Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.34.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 622
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.34.0",
+      "releaseName": "v4.34.0",
+      "releasePublishedAt": "2022-06-20T15:49:33Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.34.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1848
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.33.0",
+      "releaseName": "v4.33.0",
+      "releasePublishedAt": "2022-05-13T14:15:02Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.33.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 51
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.33.0",
+      "releaseName": "v4.33.0",
+      "releasePublishedAt": "2022-05-13T14:15:02Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.33.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 64
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.33.0",
+      "releaseName": "v4.33.0",
+      "releasePublishedAt": "2022-05-13T14:15:02Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.33.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 912
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.33.0",
+      "releaseName": "v4.33.0",
+      "releasePublishedAt": "2022-05-13T14:15:02Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.33.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 5454
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.33.0",
+      "releaseName": "v4.33.0",
+      "releasePublishedAt": "2022-05-13T14:15:02Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.33.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 79
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.33.0",
+      "releaseName": "v4.33.0",
+      "releasePublishedAt": "2022-05-13T14:15:02Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.33.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 219
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.32.1",
+      "releaseName": "v4.32.1",
+      "releasePublishedAt": "2022-04-21T09:52:00Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.32.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 81
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.32.0",
+      "releaseName": "v4.32.0",
+      "releasePublishedAt": "2022-03-15T23:24:58Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.32.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 573
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.32.0",
+      "releaseName": "v4.32.0",
+      "releasePublishedAt": "2022-03-15T23:24:58Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.32.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 109
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.32.0",
+      "releaseName": "v4.32.0",
+      "releasePublishedAt": "2022-03-15T23:24:58Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.32.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 5995
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.32.0",
+      "releaseName": "v4.32.0",
+      "releasePublishedAt": "2022-03-15T23:24:58Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.32.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 14763
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.32.0",
+      "releaseName": "v4.32.0",
+      "releasePublishedAt": "2022-03-15T23:24:58Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.32.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 443
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.32.0",
+      "releaseName": "v4.32.0",
+      "releasePublishedAt": "2022-03-15T23:24:58Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.32.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1402
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.1",
+      "releaseName": "v4.31.1",
+      "releasePublishedAt": "2022-02-08T13:02:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 171
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.1",
+      "releaseName": "v4.31.1",
+      "releasePublishedAt": "2022-02-08T13:02:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 90
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.1",
+      "releaseName": "v4.31.1",
+      "releasePublishedAt": "2022-02-08T13:02:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 3519
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.1",
+      "releaseName": "v4.31.1",
+      "releasePublishedAt": "2022-02-08T13:02:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 10841
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.1",
+      "releaseName": "v4.31.1",
+      "releasePublishedAt": "2022-02-08T13:02:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 286
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.1",
+      "releaseName": "v4.31.1",
+      "releasePublishedAt": "2022-02-08T13:02:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 772
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.0",
+      "releaseName": "v4.31.0",
+      "releasePublishedAt": "2022-01-18T14:02:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 89
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.0",
+      "releaseName": "v4.31.0",
+      "releasePublishedAt": "2022-01-18T14:02:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 104
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.0",
+      "releaseName": "v4.31.0",
+      "releasePublishedAt": "2022-01-18T14:02:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 2594
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.0",
+      "releaseName": "v4.31.0",
+      "releasePublishedAt": "2022-01-18T14:02:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 8484
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.0",
+      "releaseName": "v4.31.0",
+      "releasePublishedAt": "2022-01-18T14:02:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 228
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.31.0",
+      "releaseName": "v4.31.0",
+      "releasePublishedAt": "2022-01-18T14:02:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.31.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 611
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.30.1",
+      "releaseName": "v4.30.1",
+      "releasePublishedAt": "2021-11-17T15:16:10Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.30.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 104
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.30.0",
+      "releaseName": "v4.30.0",
+      "releasePublishedAt": "2021-11-17T13:12:28Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.30.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 142
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.30.0",
+      "releaseName": "v4.30.0",
+      "releasePublishedAt": "2021-11-17T13:12:28Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.30.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 64
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.30.0",
+      "releaseName": "v4.30.0",
+      "releasePublishedAt": "2021-11-17T13:12:28Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.30.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 4326
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.30.0",
+      "releaseName": "v4.30.0",
+      "releasePublishedAt": "2021-11-17T13:12:28Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.30.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 9070
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.30.0",
+      "releaseName": "v4.30.0",
+      "releasePublishedAt": "2021-11-17T13:12:28Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.30.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 327
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.30.0",
+      "releaseName": "v4.30.0",
+      "releasePublishedAt": "2021-11-17T13:12:28Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.30.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1036
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.1",
+      "releaseName": "v4.29.1",
+      "releasePublishedAt": "2021-09-07T14:10:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 130
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.1",
+      "releaseName": "v4.29.1",
+      "releasePublishedAt": "2021-09-07T14:10:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 81
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.1",
+      "releaseName": "v4.29.1",
+      "releasePublishedAt": "2021-09-07T14:10:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 3420
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.1",
+      "releaseName": "v4.29.1",
+      "releasePublishedAt": "2021-09-07T14:10:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 10800
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.1",
+      "releaseName": "v4.29.1",
+      "releasePublishedAt": "2021-09-07T14:10:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 283
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.1",
+      "releaseName": "v4.29.1",
+      "releasePublishedAt": "2021-09-07T14:10:04Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 1259
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.0",
+      "releaseName": "v4.29.0",
+      "releasePublishedAt": "2021-08-03T16:49:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 91
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.0",
+      "releaseName": "v4.29.0",
+      "releasePublishedAt": "2021-08-03T16:49:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 73
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.0",
+      "releaseName": "v4.29.0",
+      "releasePublishedAt": "2021-08-03T16:49:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 2801
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.0",
+      "releaseName": "v4.29.0",
+      "releasePublishedAt": "2021-08-03T16:49:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 8900
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.0",
+      "releaseName": "v4.29.0",
+      "releasePublishedAt": "2021-08-03T16:49:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 224
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.29.0",
+      "releaseName": "v4.29.0",
+      "releasePublishedAt": "2021-08-03T16:49:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.29.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 664
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.2",
+      "releaseName": "Release v4.28.2",
+      "releasePublishedAt": "2021-06-03T14:52:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.2",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 96
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.2",
+      "releaseName": "Release v4.28.2",
+      "releasePublishedAt": "2021-06-03T14:52:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.2",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 83
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.2",
+      "releaseName": "Release v4.28.2",
+      "releasePublishedAt": "2021-06-03T14:52:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.2",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 3363
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.2",
+      "releaseName": "Release v4.28.2",
+      "releasePublishedAt": "2021-06-03T14:52:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.2",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 10086
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.2",
+      "releaseName": "Release v4.28.2",
+      "releasePublishedAt": "2021-06-03T14:52:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.2",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 232
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.2",
+      "releaseName": "Release v4.28.2",
+      "releasePublishedAt": "2021-06-03T14:52:50Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.2",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 755
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.1",
+      "releaseName": "Release v4.28.1",
+      "releasePublishedAt": "2021-05-28T23:22:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 47
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.1",
+      "releaseName": "Release v4.28.1",
+      "releasePublishedAt": "2021-05-28T23:22:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 54
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.1",
+      "releaseName": "Release v4.28.1",
+      "releasePublishedAt": "2021-05-28T23:22:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 711
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.1",
+      "releaseName": "Release v4.28.1",
+      "releasePublishedAt": "2021-05-28T23:22:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 2155
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.1",
+      "releaseName": "Release v4.28.1",
+      "releasePublishedAt": "2021-05-28T23:22:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 75
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.1",
+      "releaseName": "Release v4.28.1",
+      "releasePublishedAt": "2021-05-28T23:22:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 175
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.0",
+      "releaseName": "Release v4.28.0",
+      "releasePublishedAt": "2021-05-27T12:59:42Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 43
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.0",
+      "releaseName": "Release v4.28.0",
+      "releasePublishedAt": "2021-05-27T12:59:42Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 49
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.0",
+      "releaseName": "Release v4.28.0",
+      "releasePublishedAt": "2021-05-27T12:59:42Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 266
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.0",
+      "releaseName": "Release v4.28.0",
+      "releasePublishedAt": "2021-05-27T12:59:42Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 416
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.0",
+      "releaseName": "Release v4.28.0",
+      "releasePublishedAt": "2021-05-27T12:59:42Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 45
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.28.0",
+      "releaseName": "Release v4.28.0",
+      "releasePublishedAt": "2021-05-27T12:59:42Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.28.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 88
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.27.0",
+      "releaseName": "Release v4.27.0",
+      "releasePublishedAt": "2021-03-22T15:02:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.27.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 96
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.27.0",
+      "releaseName": "Release v4.27.0",
+      "releasePublishedAt": "2021-03-22T15:02:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.27.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 72
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.27.0",
+      "releaseName": "Release v4.27.0",
+      "releasePublishedAt": "2021-03-22T15:02:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.27.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 3745
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.27.0",
+      "releaseName": "Release v4.27.0",
+      "releasePublishedAt": "2021-03-22T15:02:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.27.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 7805
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.27.0",
+      "releaseName": "Release v4.27.0",
+      "releasePublishedAt": "2021-03-22T15:02:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.27.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 234
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.27.0",
+      "releaseName": "Release v4.27.0",
+      "releasePublishedAt": "2021-03-22T15:02:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.27.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 770
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.26.0",
+      "releaseName": "Release v4.26.0",
+      "releasePublishedAt": "2021-02-25T18:42:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.26.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 58
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.26.0",
+      "releaseName": "Release v4.26.0",
+      "releasePublishedAt": "2021-02-25T18:42:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.26.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 64
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.26.0",
+      "releaseName": "Release v4.26.0",
+      "releasePublishedAt": "2021-02-25T18:42:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.26.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 1465
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.26.0",
+      "releaseName": "Release v4.26.0",
+      "releasePublishedAt": "2021-02-25T18:42:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.26.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 3134
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.26.0",
+      "releaseName": "Release v4.26.0",
+      "releasePublishedAt": "2021-02-25T18:42:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.26.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 105
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.26.0",
+      "releaseName": "Release v4.26.0",
+      "releasePublishedAt": "2021-02-25T18:42:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.26.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 403
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.25.0",
+      "releaseName": "Release v4.25.0",
+      "releasePublishedAt": "2021-01-27T12:26:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.25.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 66
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.25.0",
+      "releaseName": "Release v4.25.0",
+      "releasePublishedAt": "2021-01-27T12:26:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.25.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 76
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.25.0",
+      "releaseName": "Release v4.25.0",
+      "releasePublishedAt": "2021-01-27T12:26:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.25.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 1563
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.25.0",
+      "releaseName": "Release v4.25.0",
+      "releasePublishedAt": "2021-01-27T12:26:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.25.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 3327
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.25.0",
+      "releaseName": "Release v4.25.0",
+      "releasePublishedAt": "2021-01-27T12:26:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.25.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 130
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.25.0",
+      "releaseName": "Release v4.25.0",
+      "releasePublishedAt": "2021-01-27T12:26:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.25.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 419
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.1",
+      "releaseName": "Release v4.24.1",
+      "releasePublishedAt": "2020-12-12T15:00:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 73
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.1",
+      "releaseName": "Release v4.24.1",
+      "releasePublishedAt": "2020-12-12T15:00:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 73
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.1",
+      "releaseName": "Release v4.24.1",
+      "releasePublishedAt": "2020-12-12T15:00:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 1441
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.1",
+      "releaseName": "Release v4.24.1",
+      "releasePublishedAt": "2020-12-12T15:00:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 3053
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.1",
+      "releaseName": "Release v4.24.1",
+      "releasePublishedAt": "2020-12-12T15:00:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 155
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.1",
+      "releaseName": "Release v4.24.1",
+      "releasePublishedAt": "2020-12-12T15:00:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 433
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.0",
+      "releaseName": "Release v4.24.0",
+      "releasePublishedAt": "2020-12-03T16:33:43Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 38
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.0",
+      "releaseName": "Release v4.24.0",
+      "releasePublishedAt": "2020-12-03T16:33:43Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 58
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.0",
+      "releaseName": "Release v4.24.0",
+      "releasePublishedAt": "2020-12-03T16:33:43Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 269
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.0",
+      "releaseName": "Release v4.24.0",
+      "releasePublishedAt": "2020-12-03T16:33:43Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 478
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.0",
+      "releaseName": "Release v4.24.0",
+      "releasePublishedAt": "2020-12-03T16:33:43Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 61
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.24.0",
+      "releaseName": "Release v4.24.0",
+      "releasePublishedAt": "2020-12-03T16:33:43Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.24.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 106
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.23.0",
+      "releaseName": "Release v4.23.0",
+      "releasePublishedAt": "2020-10-20T21:16:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.23.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 51
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.23.0",
+      "releaseName": "Release v4.23.0",
+      "releasePublishedAt": "2020-10-20T21:16:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.23.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 43
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.23.0",
+      "releaseName": "Release v4.23.0",
+      "releasePublishedAt": "2020-10-20T21:16:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.23.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 690
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.23.0",
+      "releaseName": "Release v4.23.0",
+      "releasePublishedAt": "2020-10-20T21:16:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.23.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 1233
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.23.0",
+      "releaseName": "Release v4.23.0",
+      "releasePublishedAt": "2020-10-20T21:16:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.23.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 129
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.23.0",
+      "releaseName": "Release v4.23.0",
+      "releasePublishedAt": "2020-10-20T21:16:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.23.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 346
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.22.0",
+      "releaseName": "Release v4.22.0",
+      "releasePublishedAt": "2020-09-22T16:46:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.22.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 41
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.22.0",
+      "releaseName": "Release v4.22.0",
+      "releasePublishedAt": "2020-09-22T16:46:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.22.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 31
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.22.0",
+      "releaseName": "Release v4.22.0",
+      "releasePublishedAt": "2020-09-22T16:46:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.22.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 311
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.22.0",
+      "releaseName": "Release v4.22.0",
+      "releasePublishedAt": "2020-09-22T16:46:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.22.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 514
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.22.0",
+      "releaseName": "Release v4.22.0",
+      "releasePublishedAt": "2020-09-22T16:46:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.22.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 58
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.22.0",
+      "releaseName": "Release v4.22.0",
+      "releasePublishedAt": "2020-09-22T16:46:46Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.22.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 142
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.21.1",
+      "releaseName": "Release v4.21.1",
+      "releasePublishedAt": "2020-08-19T13:03:36Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.21.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 32
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.21.1",
+      "releaseName": "Release v4.21.1",
+      "releasePublishedAt": "2020-08-19T13:03:36Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.21.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 39
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.21.1",
+      "releaseName": "Release v4.21.1",
+      "releasePublishedAt": "2020-08-19T13:03:36Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.21.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 303
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.21.1",
+      "releaseName": "Release v4.21.1",
+      "releasePublishedAt": "2020-08-19T13:03:36Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.21.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 540
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.21.1",
+      "releaseName": "Release v4.21.1",
+      "releasePublishedAt": "2020-08-19T13:03:36Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.21.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 71
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.21.1",
+      "releaseName": "Release v4.21.1",
+      "releasePublishedAt": "2020-08-19T13:03:36Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.21.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 159
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.2",
+      "releaseName": "Release v4.20.2",
+      "releasePublishedAt": "2020-08-12T16:09:58Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.2",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 25
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.2",
+      "releaseName": "Release v4.20.2",
+      "releasePublishedAt": "2020-08-12T16:09:58Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.2",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 32
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.2",
+      "releaseName": "Release v4.20.2",
+      "releasePublishedAt": "2020-08-12T16:09:58Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.2",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 285
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.2",
+      "releaseName": "Release v4.20.2",
+      "releasePublishedAt": "2020-08-12T16:09:58Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.2",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 27
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.2",
+      "releaseName": "Release v4.20.2",
+      "releasePublishedAt": "2020-08-12T16:09:58Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.2",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 30
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.1",
+      "releaseName": "Release v4.20.1",
+      "releasePublishedAt": "2020-07-13T19:19:39Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 26
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.0",
+      "releaseName": "Release v4.20.0",
+      "releasePublishedAt": "2020-07-07T10:25:01Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 40
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.0",
+      "releaseName": "Release v4.20.0",
+      "releasePublishedAt": "2020-07-07T10:25:01Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 35
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.0",
+      "releaseName": "Release v4.20.0",
+      "releasePublishedAt": "2020-07-07T10:25:01Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 349
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.0",
+      "releaseName": "Release v4.20.0",
+      "releasePublishedAt": "2020-07-07T10:25:01Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 958
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.0",
+      "releaseName": "Release v4.20.0",
+      "releasePublishedAt": "2020-07-07T10:25:01Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 196
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.20.0",
+      "releaseName": "Release v4.20.0",
+      "releasePublishedAt": "2020-07-07T10:25:01Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.20.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 165
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.1",
+      "releaseName": "Release v4.19.1",
+      "releasePublishedAt": "2020-06-07T10:23:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 32
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.1",
+      "releaseName": "Release v4.19.1",
+      "releasePublishedAt": "2020-06-07T10:23:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 29
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.1",
+      "releaseName": "Release v4.19.1",
+      "releasePublishedAt": "2020-06-07T10:23:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 273
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.1",
+      "releaseName": "Release v4.19.1",
+      "releasePublishedAt": "2020-06-07T10:23:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 508
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.1",
+      "releaseName": "Release v4.19.1",
+      "releasePublishedAt": "2020-06-07T10:23:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 78
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.1",
+      "releaseName": "Release v4.19.1",
+      "releasePublishedAt": "2020-06-07T10:23:08Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 120
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.0",
+      "releaseName": "Release v4.19.0",
+      "releasePublishedAt": "2020-06-03T10:10:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 29
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.0",
+      "releaseName": "Release v4.19.0",
+      "releasePublishedAt": "2020-06-03T10:10:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 35
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.0",
+      "releaseName": "Release v4.19.0",
+      "releasePublishedAt": "2020-06-03T10:10:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 100
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.0",
+      "releaseName": "Release v4.19.0",
+      "releasePublishedAt": "2020-06-03T10:10:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 103
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.0",
+      "releaseName": "Release v4.19.0",
+      "releasePublishedAt": "2020-06-03T10:10:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 40
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.19.0",
+      "releaseName": "Release v4.19.0",
+      "releasePublishedAt": "2020-06-03T10:10:22Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.19.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 60
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.18.0",
+      "releaseName": "Release v4.18.0",
+      "releasePublishedAt": "2020-03-24T12:23:54Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.18.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 46
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.18.0",
+      "releaseName": "Release v4.18.0",
+      "releasePublishedAt": "2020-03-24T12:23:54Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.18.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 33
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.18.0",
+      "releaseName": "Release v4.18.0",
+      "releasePublishedAt": "2020-03-24T12:23:54Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.18.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 621
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.18.0",
+      "releaseName": "Release v4.18.0",
+      "releasePublishedAt": "2020-03-24T12:23:54Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.18.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 1069
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.18.0",
+      "releaseName": "Release v4.18.0",
+      "releasePublishedAt": "2020-03-24T12:23:54Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.18.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 89
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.18.0",
+      "releaseName": "Release v4.18.0",
+      "releasePublishedAt": "2020-03-24T12:23:54Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.18.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 228
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.2",
+      "releaseName": "Release v4.17.2",
+      "releasePublishedAt": "2020-03-03T13:20:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.2",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 27
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.2",
+      "releaseName": "Release v4.17.2",
+      "releasePublishedAt": "2020-03-03T13:20:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.2",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 25
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.2",
+      "releaseName": "Release v4.17.2",
+      "releasePublishedAt": "2020-03-03T13:20:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.2",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 190
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.2",
+      "releaseName": "Release v4.17.2",
+      "releasePublishedAt": "2020-03-03T13:20:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.2",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 299
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.2",
+      "releaseName": "Release v4.17.2",
+      "releasePublishedAt": "2020-03-03T13:20:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.2",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 45
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.2",
+      "releaseName": "Release v4.17.2",
+      "releasePublishedAt": "2020-03-03T13:20:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.2",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 99
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.1",
+      "releaseName": "Release v4.17.1",
+      "releasePublishedAt": "2020-02-20T11:29:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 31
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.1",
+      "releaseName": "Release v4.17.1",
+      "releasePublishedAt": "2020-02-20T11:29:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.1",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 34
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.1",
+      "releaseName": "Release v4.17.1",
+      "releasePublishedAt": "2020-02-20T11:29:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 133
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.1",
+      "releaseName": "Release v4.17.1",
+      "releasePublishedAt": "2020-02-20T11:29:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 204
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.1",
+      "releaseName": "Release v4.17.1",
+      "releasePublishedAt": "2020-02-20T11:29:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 46
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.1",
+      "releaseName": "Release v4.17.1",
+      "releasePublishedAt": "2020-02-20T11:29:29Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 80
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.0",
+      "releaseName": "Release v4.17.0",
+      "releasePublishedAt": "2020-02-17T12:36:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 25
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.0",
+      "releaseName": "Release v4.17.0",
+      "releasePublishedAt": "2020-02-17T12:36:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.0",
+      "platform": "android",
+      "distribution": "apk",
+      "downloadCount": 36
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.0",
+      "releaseName": "Release v4.17.0",
+      "releasePublishedAt": "2020-02-17T12:36:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 49
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.0",
+      "releaseName": "Release v4.17.0",
+      "releasePublishedAt": "2020-02-17T12:36:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 131
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.0",
+      "releaseName": "Release v4.17.0",
+      "releasePublishedAt": "2020-02-17T12:36:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 40
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.17.0",
+      "releaseName": "Release v4.17.0",
+      "releasePublishedAt": "2020-02-17T12:36:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.17.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 50
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.16.1",
+      "releaseName": "Release v4.16.1",
+      "releasePublishedAt": "2020-01-18T16:54:44Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.16.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 47
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.16.1",
+      "releaseName": "Release v4.16.1",
+      "releasePublishedAt": "2020-01-18T16:54:44Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.16.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 219
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.16.1",
+      "releaseName": "Release v4.16.1",
+      "releasePublishedAt": "2020-01-18T16:54:44Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.16.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 464
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.16.1",
+      "releaseName": "Release v4.16.1",
+      "releasePublishedAt": "2020-01-18T16:54:44Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.16.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 64
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.16.1",
+      "releaseName": "Release v4.16.1",
+      "releasePublishedAt": "2020-01-18T16:54:44Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.16.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 125
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.16.0",
+      "releaseName": "Release v4.16.0",
+      "releasePublishedAt": "2019-12-17T09:58:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.16.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 48
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.16.0",
+      "releaseName": "Release v4.16.0",
+      "releasePublishedAt": "2019-12-17T09:58:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.16.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 311
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.16.0",
+      "releaseName": "Release v4.16.0",
+      "releasePublishedAt": "2019-12-17T09:58:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.16.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 1072
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.16.0",
+      "releaseName": "Release v4.16.0",
+      "releasePublishedAt": "2019-12-17T09:58:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.16.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 70
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.16.0",
+      "releaseName": "Release v4.16.0",
+      "releasePublishedAt": "2019-12-17T09:58:38Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.16.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 157
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.15.0",
+      "releaseName": "Release v4.15.0",
+      "releasePublishedAt": "2019-12-05T10:46:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.15.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 43
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.15.0",
+      "releaseName": "Release v4.15.0",
+      "releasePublishedAt": "2019-12-05T10:46:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.15.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 119
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.15.0",
+      "releaseName": "Release v4.15.0",
+      "releasePublishedAt": "2019-12-05T10:46:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.15.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 480
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.15.0",
+      "releaseName": "Release v4.15.0",
+      "releasePublishedAt": "2019-12-05T10:46:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.15.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 52
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.15.0",
+      "releaseName": "Release v4.15.0",
+      "releasePublishedAt": "2019-12-05T10:46:31Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.15.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 93
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.14.1",
+      "releaseName": "Release v4.14.1",
+      "releasePublishedAt": "2019-10-30T10:45:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.14.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 52
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.14.1",
+      "releaseName": "Release v4.14.1",
+      "releasePublishedAt": "2019-10-30T10:45:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.14.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 318
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.14.1",
+      "releaseName": "Release v4.14.1",
+      "releasePublishedAt": "2019-10-30T10:45:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.14.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 688
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.14.1",
+      "releaseName": "Release v4.14.1",
+      "releasePublishedAt": "2019-10-30T10:45:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.14.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 69
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.14.1",
+      "releaseName": "Release v4.14.1",
+      "releasePublishedAt": "2019-10-30T10:45:41Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.14.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 165
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.13.1",
+      "releaseName": "Release v4.13.1",
+      "releasePublishedAt": "2019-10-01T10:41:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.13.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 43
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.13.1",
+      "releaseName": "Release v4.13.1",
+      "releasePublishedAt": "2019-10-01T10:41:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.13.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 259
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.13.1",
+      "releaseName": "Release v4.13.1",
+      "releasePublishedAt": "2019-10-01T10:41:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.13.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 530
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.13.1",
+      "releaseName": "Release v4.13.1",
+      "releasePublishedAt": "2019-10-01T10:41:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.13.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 81
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.13.1",
+      "releaseName": "Release v4.13.1",
+      "releasePublishedAt": "2019-10-01T10:41:59Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.13.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 136
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.13.0",
+      "releaseName": "Release v4.13.0",
+      "releasePublishedAt": "2019-09-25T11:20:36Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.13.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 28
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.13.0",
+      "releaseName": "Release v4.13.0",
+      "releasePublishedAt": "2019-09-25T11:20:36Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.13.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 134
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.13.0",
+      "releaseName": "Release v4.13.0",
+      "releasePublishedAt": "2019-09-25T11:20:36Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.13.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 194
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.13.0",
+      "releaseName": "Release v4.13.0",
+      "releasePublishedAt": "2019-09-25T11:20:36Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.13.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 50
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.13.0",
+      "releaseName": "Release v4.13.0",
+      "releasePublishedAt": "2019-09-25T11:20:36Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.13.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 69
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.12.0",
+      "releaseName": "Release 4.12.0",
+      "releasePublishedAt": "2019-09-17T13:50:03Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.12.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 31
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.12.0",
+      "releaseName": "Release 4.12.0",
+      "releasePublishedAt": "2019-09-17T13:50:03Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.12.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 80
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.12.0",
+      "releaseName": "Release 4.12.0",
+      "releasePublishedAt": "2019-09-17T13:50:03Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.12.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 155
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.12.0",
+      "releaseName": "Release 4.12.0",
+      "releasePublishedAt": "2019-09-17T13:50:03Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.12.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 41
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.12.0",
+      "releaseName": "Release 4.12.0",
+      "releasePublishedAt": "2019-09-17T13:50:03Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.12.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 49
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.11.1",
+      "releaseName": "Release 4.11.1",
+      "releasePublishedAt": "2019-08-21T17:44:19Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.11.1",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 53
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.11.1",
+      "releaseName": "Release 4.11.1",
+      "releasePublishedAt": "2019-08-21T17:44:19Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.11.1",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 196
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.11.1",
+      "releaseName": "Release 4.11.1",
+      "releasePublishedAt": "2019-08-21T17:44:19Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.11.1",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 457
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.11.1",
+      "releaseName": "Release 4.11.1",
+      "releasePublishedAt": "2019-08-21T17:44:19Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.11.1",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 57
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.11.1",
+      "releaseName": "Release 4.11.1",
+      "releasePublishedAt": "2019-08-21T17:44:19Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.11.1",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 107
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.11.0",
+      "releaseName": "Release 4.11.0",
+      "releasePublishedAt": "2019-08-14T09:14:27Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.11.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 44
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.11.0",
+      "releaseName": "Release 4.11.0",
+      "releasePublishedAt": "2019-08-14T09:14:27Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.11.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 137
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.11.0",
+      "releaseName": "Release 4.11.0",
+      "releasePublishedAt": "2019-08-14T09:14:27Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.11.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 190
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.11.0",
+      "releaseName": "Release 4.11.0",
+      "releasePublishedAt": "2019-08-14T09:14:27Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.11.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 48
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.11.0",
+      "releaseName": "Release 4.11.0",
+      "releasePublishedAt": "2019-08-14T09:14:27Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.11.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 73
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.10.0",
+      "releaseName": "Release 4.10.0",
+      "releasePublishedAt": "2019-06-28T14:42:12Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.10.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 99
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.10.0",
+      "releaseName": "Release 4.10.0",
+      "releasePublishedAt": "2019-06-28T14:42:12Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.10.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 469
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.10.0",
+      "releaseName": "Release 4.10.0",
+      "releasePublishedAt": "2019-06-28T14:42:12Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.10.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 926
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.10.0",
+      "releaseName": "Release 4.10.0",
+      "releasePublishedAt": "2019-06-28T14:42:12Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.10.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 144
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.10.0",
+      "releaseName": "Release 4.10.0",
+      "releasePublishedAt": "2019-06-28T14:42:12Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.10.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 205
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.9.0",
+      "releaseName": "Release 4.9.0",
+      "releasePublishedAt": "2019-06-13T15:07:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.9.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 45
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.9.0",
+      "releaseName": "Release 4.9.0",
+      "releasePublishedAt": "2019-06-13T15:07:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.9.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 249
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.9.0",
+      "releaseName": "Release 4.9.0",
+      "releasePublishedAt": "2019-06-13T15:07:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.9.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 621
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.9.0",
+      "releaseName": "Release 4.9.0",
+      "releasePublishedAt": "2019-06-13T15:07:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.9.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 63
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.9.0",
+      "releaseName": "Release 4.9.0",
+      "releasePublishedAt": "2019-06-13T15:07:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.9.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 131
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.8.0",
+      "releaseName": "Release 4.8.0",
+      "releasePublishedAt": "2019-06-06T22:35:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.8.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 30
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.8.0",
+      "releaseName": "Release 4.8.0",
+      "releasePublishedAt": "2019-06-06T22:35:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.8.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 85
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.8.0",
+      "releaseName": "Release 4.8.0",
+      "releasePublishedAt": "2019-06-06T22:35:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.8.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 353
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.8.0",
+      "releaseName": "Release 4.8.0",
+      "releasePublishedAt": "2019-06-06T22:35:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.8.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 40
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.8.0",
+      "releaseName": "Release 4.8.0",
+      "releasePublishedAt": "2019-06-06T22:35:32Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.8.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 48
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.7.0",
+      "releaseName": "Release 4.7.0",
+      "releasePublishedAt": "2019-05-10T12:09:05Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.7.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 36
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.7.0",
+      "releaseName": "Release 4.7.0",
+      "releasePublishedAt": "2019-05-10T12:09:05Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.7.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 207
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.7.0",
+      "releaseName": "Release 4.7.0",
+      "releasePublishedAt": "2019-05-10T12:09:05Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.7.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 455
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.7.0",
+      "releaseName": "Release 4.7.0",
+      "releasePublishedAt": "2019-05-10T12:09:05Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.7.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 68
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.7.0",
+      "releaseName": "Release 4.7.0",
+      "releasePublishedAt": "2019-05-10T12:09:05Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.7.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 91
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.6.0",
+      "releaseName": "Release 4.6.0",
+      "releasePublishedAt": "2019-03-27T14:07:05Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.6.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 42
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.6.0",
+      "releaseName": "Release 4.6.0",
+      "releasePublishedAt": "2019-03-27T14:07:05Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.6.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 319
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.6.0",
+      "releaseName": "Release 4.6.0",
+      "releasePublishedAt": "2019-03-27T14:07:05Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.6.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 565
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.6.0",
+      "releaseName": "Release 4.6.0",
+      "releasePublishedAt": "2019-03-27T14:07:05Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.6.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 76
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.6.0",
+      "releaseName": "Release 4.6.0",
+      "releasePublishedAt": "2019-03-27T14:07:05Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.6.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 118
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.5.0",
+      "releaseName": "Release 4.5.0",
+      "releasePublishedAt": "2019-03-04T15:46:16Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.5.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 29
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.5.0",
+      "releaseName": "Release 4.5.0",
+      "releasePublishedAt": "2019-03-04T15:46:16Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.5.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 182
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.5.0",
+      "releaseName": "Release 4.5.0",
+      "releasePublishedAt": "2019-03-04T15:46:16Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.5.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 356
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.5.0",
+      "releaseName": "Release 4.5.0",
+      "releasePublishedAt": "2019-03-04T15:46:16Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.5.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 58
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.5.0",
+      "releaseName": "Release 4.5.0",
+      "releasePublishedAt": "2019-03-04T15:46:16Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.5.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 82
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.4.0",
+      "releaseName": "Release 4.4.0",
+      "releasePublishedAt": "2019-01-18T17:12:02Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.4.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 44
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.4.0",
+      "releaseName": "Release 4.4.0",
+      "releasePublishedAt": "2019-01-18T17:12:02Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.4.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 334
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.4.0",
+      "releaseName": "Release 4.4.0",
+      "releasePublishedAt": "2019-01-18T17:12:02Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.4.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 658
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.4.0",
+      "releaseName": "Release 4.4.0",
+      "releasePublishedAt": "2019-01-18T17:12:02Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.4.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 68
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.4.0",
+      "releaseName": "Release 4.4.0",
+      "releasePublishedAt": "2019-01-18T17:12:02Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.4.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 145
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.3.0",
+      "releaseName": "Release 4.3.0",
+      "releasePublishedAt": "2018-12-03T17:06:48Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.3.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 57
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.3.0",
+      "releaseName": "Release 4.3.0",
+      "releasePublishedAt": "2018-12-03T17:06:48Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.3.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 348
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.3.0",
+      "releaseName": "Release 4.3.0",
+      "releasePublishedAt": "2018-12-03T17:06:48Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.3.0",
+      "platform": "windows",
+      "distribution": "exe",
+      "downloadCount": 680
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.3.0",
+      "releaseName": "Release 4.3.0",
+      "releasePublishedAt": "2018-12-03T17:06:48Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.3.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 59
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.3.0",
+      "releaseName": "Release 4.3.0",
+      "releasePublishedAt": "2018-12-03T17:06:48Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.3.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 169
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.2.0",
+      "releaseName": "Release 4.2.0",
+      "releasePublishedAt": "2018-11-25T16:16:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.2.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 32
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.2.0",
+      "releaseName": "Release 4.2.0",
+      "releasePublishedAt": "2018-11-25T16:16:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.2.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 104
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.2.0",
+      "releaseName": "Release 4.2.0",
+      "releasePublishedAt": "2018-11-25T16:16:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.2.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 45
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.2.0",
+      "releaseName": "Release 4.2.0",
+      "releasePublishedAt": "2018-11-25T16:16:47Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.2.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 71
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.1.0",
+      "releaseName": "Release 4.1.0",
+      "releasePublishedAt": "2018-08-17T12:21:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.1.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 79
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.1.0",
+      "releaseName": "Release 4.1.0",
+      "releasePublishedAt": "2018-08-17T12:21:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.1.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 622
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.1.0",
+      "releaseName": "Release 4.1.0",
+      "releasePublishedAt": "2018-08-17T12:21:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.1.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 164
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.1.0",
+      "releaseName": "Release 4.1.0",
+      "releasePublishedAt": "2018-08-17T12:21:34Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.1.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 277
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.0.0",
+      "releaseName": "Release 4.0.0",
+      "releasePublishedAt": "2018-08-02T11:59:17Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.0.0",
+      "platform": "linux",
+      "distribution": "rpm",
+      "downloadCount": 43
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.0.0",
+      "releaseName": "Release 4.0.0",
+      "releasePublishedAt": "2018-08-02T11:59:17Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.0.0",
+      "platform": "macos",
+      "distribution": "zip",
+      "downloadCount": 295
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.0.0",
+      "releaseName": "Release 4.0.0",
+      "releasePublishedAt": "2018-08-02T11:59:17Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.0.0",
+      "platform": "linux",
+      "distribution": "appimage",
+      "downloadCount": 69
+    },
+    {
+      "syncedAt": "2026-12-15T15:26:24.120Z",
+      "releaseTag": "v4.0.0",
+      "releaseName": "Release 4.0.0",
+      "releasePublishedAt": "2018-08-02T11:59:17Z",
+      "releaseHtmlUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/tag/v4.0.0",
+      "platform": "linux",
+      "distribution": "deb",
+      "downloadCount": 94
     }
   ]
 }
